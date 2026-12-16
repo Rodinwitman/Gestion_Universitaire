@@ -1,0 +1,17 @@
+{
+    "name": "univ/evenements-backend",
+    "description": "API des evenements universitaires",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "vlucas/phpdotenv": "^5.6",
+        "firebase/php-jwt": "^7.3",
+        "endroid/qr-code": "^6.0",
+        "phpmailer/phpmailer": "^7.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
