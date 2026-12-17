@@ -53,3 +53,4 @@ final class JwtService
         return $secret;
     }
 }
+

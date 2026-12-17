@@ -76,3 +76,4 @@ $router->add('POST', '/api/checkin', [CheckInController::class, 'scan']);
 $router->add('GET', '/api/admin/dashboard', [DashboardController::class, 'admin']);
 
 $router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
+

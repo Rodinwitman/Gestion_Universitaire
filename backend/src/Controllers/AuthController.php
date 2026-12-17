@@ -102,4 +102,3 @@ final class AuthController
         Response::json(['user' => User::publicData($user)]);
     }
 }
-
